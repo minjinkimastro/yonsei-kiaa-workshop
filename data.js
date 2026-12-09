@@ -75,8 +75,8 @@ window.WORKSHOP_DATA = {
     {
         "no": 13,
         "name": "Hayeong Jeong",
-        "position": "Pusan National University",
-        "affiliation": "gkdud1163@gmail.com"
+        "position": "Graduate",
+        "affiliation": "Pusan National University"
     },
     {
         "no": 14,
@@ -194,162 +194,168 @@ window.WORKSHOP_DATA = {
     },
     {
         "no": 33,
+        "name": "Myunghun Kim",
+        "position": "Graduate",
+        "affiliation": "Yonsei University"
+    },
+    {
+        "no": 34,
         "name": "Myungshin Im",
         "position": "Professor/Research Staff",
         "affiliation": "Seoul National University"
     },
     {
-        "no": 34,
+        "no": 35,
         "name": "Pinsong Zhao",
         "position": "Postdoc",
         "affiliation": "KIAA/PKU"
     },
     {
-        "no": 35,
+        "no": 36,
         "name": "Ruancun Li",
         "position": "Postdoc",
         "affiliation": "Max Planck Institute for Extraterrestrial Physics"
     },
     {
-        "no": 36,
+        "no": 37,
         "name": "Rui Zhou",
         "position": "Undergraduate",
         "affiliation": "Peking University"
     },
     {
-        "no": 37,
+        "no": 38,
         "name": "Seong-Kook Lee",
-        "position": "Seoul National University",
-        "affiliation": "s.joshualee@gmail.com"
+        "position": "Professor/Research Staff",
+        "affiliation": "Seoul National University"
     },
     {
-        "no": 38,
+        "no": 39,
         "name": "Seongjae Kim",
         "position": "Postdoc",
         "affiliation": "Yonsei University"
     },
     {
-        "no": 39,
+        "no": 40,
         "name": "Shinyu Kim",
         "position": "Graduate",
         "affiliation": "Yonsei University"
     },
     {
-        "no": 40,
+        "no": 41,
         "name": "Shuochun Wang",
         "position": "Graduate",
         "affiliation": "Peking University"
     },
     {
-        "no": 41,
+        "no": 42,
         "name": "Si-Yue Yu",
         "position": "Professor/Research Staff",
         "affiliation": "Xiamen University"
     },
     {
-        "no": 42,
+        "no": 43,
         "name": "Sijia Li",
         "position": "Postdoc",
         "affiliation": "Shanghai Jiao Tong University"
     },
     {
-        "no": 43,
+        "no": 44,
         "name": "Sodam Choi",
         "position": "Graduate",
         "affiliation": "Sejong University"
     },
     {
-        "no": 44,
+        "no": 45,
         "name": "Sukyoung Yi",
         "position": "Professor/Research Staff",
         "affiliation": "Yonsei University"
     },
     {
-        "no": 45,
+        "no": 46,
         "name": "Sungsoon Lim",
         "position": "Professor/Research Staff",
         "affiliation": "Kangwon National Unversity"
     },
     {
-        "no": 46,
+        "no": 47,
         "name": "Suyeon Son",
         "position": "Postdoc",
         "affiliation": "KIAA"
     },
     {
-        "no": 47,
+        "no": 48,
         "name": "Tae-Keon Kim",
         "position": "Graduate",
         "affiliation": "Yonsei University"
     },
     {
-        "no": 48,
+        "no": 49,
         "name": "Taehyun Kim",
         "position": "Postdoc",
         "affiliation": "Yonsei"
     },
     {
-        "no": 49,
+        "no": 50,
         "name": "Taysun Kimm",
         "position": "Professor/Research Staff",
         "affiliation": "Yonsei University"
     },
     {
-        "no": 50,
+        "no": 51,
         "name": "Won-Hyeong Lee",
         "position": "Graduate",
         "affiliation": "Seoul National University"
     },
     {
-        "no": 51,
+        "no": 52,
         "name": "Woong-Seob Jeong",
         "position": "Professor/Research Staff",
         "affiliation": "Korea Astronomy and Space Science Institute (KASI)"
     },
     {
-        "no": 52,
+        "no": 53,
         "name": "Yeonwoo NAM",
         "position": "Graduate",
         "affiliation": "Department of Physics,  University of Seoul"
     },
     {
-        "no": 53,
+        "no": 54,
         "name": "Yixiao Lyu",
         "position": "Graduate",
         "affiliation": "KIAA, Peking university"
     },
     {
-        "no": 54,
+        "no": 55,
         "name": "Yongjung Kim",
         "position": "Professor/Research Staff",
         "affiliation": "Sejong University"
     },
     {
-        "no": 55,
+        "no": 56,
         "name": "Yunyi Choi",
         "position": "Graduate",
         "affiliation": "Seoul National University"
     },
     {
-        "no": 56,
+        "no": 57,
         "name": "Yutong Wang",
         "position": "Graduate",
         "affiliation": "Xiamen University"
     },
     {
-        "no": 57,
+        "no": 58,
         "name": "Zhaoyu Li",
         "position": "Professor/Research Staff",
         "affiliation": "Shanghai Jiao Tong University"
     },
     {
-        "no": 58,
+        "no": 59,
         "name": "Zhongyi Zhang",
         "position": "Undergraduate",
         "affiliation": "Peking University"
     },
     {
-        "no": 59,
+        "no": 60,
         "name": "Ziyi Zhou",
         "position": "Graduate",
         "affiliation": "Peking University"
