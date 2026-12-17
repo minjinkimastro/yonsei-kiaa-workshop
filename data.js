@@ -853,7 +853,7 @@ window.WORKSHOP_DATA = {
           "begin": "13:20",
           "end": "13:40",
           "name": "Chang-Hao Chen",
-          "title": "TBD",
+          "title": "A different pathway for black hole-galaxy coevolution at cosmic noon",
           "type": "C"
       },
       {
