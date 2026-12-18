@@ -466,7 +466,7 @@ window.WORKSHOP_DATA = {
       "begin": "14:10",
       "end": "14:25",
       "name": "Hua Gao",
-      "title": "Euclid Q1: Morphology-dependent structural sequences in the stellar haloes of central galaxies",
+      "title": "Euclid Q1: Morphology-dependent structural sequences in the stellar haloes of central galaxies [on-line]",
       "type": "C"
     },
     {
