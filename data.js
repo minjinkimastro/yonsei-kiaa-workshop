@@ -493,7 +493,7 @@ window.WORKSHOP_DATA = {
       "begin": "15:10",
       "end": "15:30",
       "name": "Sungsoon Lim",
-      "title": "TBD",
+      "title": "Globular Cluster Systems in Early-Type Galaxies: Spatial Distributions and Environments",
       "type": "C"
     },
     {
