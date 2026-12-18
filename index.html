@@ -12,6 +12,7 @@
   <style>
     .hands-on-venue { display: block; margin-top: .6rem; padding: .65rem .85rem; border: 1px solid #c5d9ee; border-left: 4px solid #245b91; border-radius: 7px; background: #edf5fd; color: #173f68; font-size: .9rem; line-height: 1.5; }
     .hands-on-venue a { color: #174f87; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .demo-lines { white-space: pre-line; line-height: 1.65; }
   </style>
 </head>
 <body>
@@ -323,7 +324,7 @@
         if (x.topic) chairedTopics.add(x.topic);
         return `<div class="program-row ${isBreak ? 'break-row':''}">
           <div class="time">${x.begin || ''}${x.end ? '–'+x.end : ''}</div>
-          <div class="program-main">${topic}<strong>${x.name || x.title || 'Session'}</strong>${x.title && x.name ? `<span>${x.title}</span>` : ''}${venueNote}</div>
+          <div class="program-main">${topic}<strong${isHandsOn && !x.name ? ' class="demo-lines"' : ''}>${x.name || x.title || 'Session'}</strong>${x.title && x.name ? `<span>${x.title}</span>` : ''}${venueNote}</div>
           <div class="badge ${x.type==='I'?'invited':''}">${x.type==='I'?'Invited':x.type==='C'?'Contributed':''}</div>
         </div>`;
       }).join('');
