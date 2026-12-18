@@ -352,11 +352,11 @@ window.WORKSHOP_DATA = {
   "program": [
     {
       "date": "2027-01-31",
-      "topic": "",
+      "topic": "Demo Session",
       "begin": "15:00",
       "end": "18:00",
       "name": "",
-      "title": "Hands on session on GalfitX, GalfitS, GalfitT, GalSpec",
+      "title": "- GalfitS : Zhongyi Zhang, Shuochun Wang, and Linxin Chen\n- GalfitX : Lin Du, Pinsong Zhao\n- GalfitT : Ziyi Zhou, Suyeon Son\n- GalSpec: Changhao Chen, Rui Zhou",
       "type": ""
     },
     {
@@ -466,7 +466,7 @@ window.WORKSHOP_DATA = {
       "begin": "14:10",
       "end": "14:25",
       "name": "Hua Gao",
-      "title": "Euclid Q1: Morphology-dependent structural sequences in the stellar haloes of central galaxies [on-line]",
+      "title": "Euclid Q1: Morphology-dependent structural sequences in the stellar haloes of central galaxies [remote]",
       "type": "C"
     },
     {
@@ -832,7 +832,7 @@ window.WORKSHOP_DATA = {
       "begin": "13:20",
       "end": "13:40",
       "name": "Chang-Hao Chen",
-      "title": "TBD",
+      "title": "A different pathway for black hole-galaxy coevolution at cosmic noon",
       "type": "C"
     },
     {
