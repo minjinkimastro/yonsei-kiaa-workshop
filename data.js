@@ -859,7 +859,7 @@ window.WORKSHOP_DATA = {
       "begin": "14:10",
       "end": "14:25",
       "name": "Shuochun Wang",
-      "title": "Broad-Line AGNs and Their Hosts in CEERS",
+      "title": "On the evolution of complexity of stellar structure of supermassive black holes",
       "type": "C"
     },
     {
